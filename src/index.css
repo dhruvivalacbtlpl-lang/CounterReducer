@@ -1,0 +1,43 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 50px;
+}
+
+h1 {
+  color: #4A90E2;
+}
+
+.count-display {
+  font-size: 50px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #333;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+}
+
+.increment {
+  background-color: #28a745; /* green */
+}
+
+.decrement {
+  background-color: #dc3545; /* red */
+}
+
+.reset {
+  background-color: #6c757d; /* gray */
+}
